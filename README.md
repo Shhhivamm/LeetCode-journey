@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0205-isomorphic-strings) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0014-longest-common-prefix) |
 | [0205-isomorphic-strings](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0205-isomorphic-strings) |
 | [0796-rotate-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0796-rotate-string) |
@@ -63,4 +65,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0169-majority-element) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->

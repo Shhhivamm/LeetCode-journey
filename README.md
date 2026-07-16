@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0160-intersection-of-two-linked-lists) |
+| [1768-merge-strings-alternately](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1768-merge-strings-alternately) |
 ## Array
 |  |
 | ------- |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0205-isomorphic-strings) |
 | [0424-longest-repeating-character-replacement](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0424-longest-repeating-character-replacement) |
 | [0796-rotate-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0796-rotate-string) |
+| [1768-merge-strings-alternately](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1768-merge-strings-alternately) |
 ## String Matching
 |  |
 | ------- |

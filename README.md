@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0002-add-two-numbers) |
 | [0189-rotate-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0189-rotate-array) |
 | [0263-ugly-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0263-ugly-number) |
+| [0509-fibonacci-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0628-maximum-product-of-three-numbers) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Shhhivamm/LeetCode-journey/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0002-add-two-numbers) |
 | [0143-reorder-list](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0143-reorder-list) |
+| [0509-fibonacci-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0509-fibonacci-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -144,4 +146,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->

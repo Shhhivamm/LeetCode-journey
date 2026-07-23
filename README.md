@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0205-isomorphic-strings) |
+| [0242-valid-anagram](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0424-longest-repeating-character-replacement) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0525-contiguous-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0525-contiguous-array) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0242-valid-anagram) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0628-maximum-product-of-three-numbers) |
 ## String
 |  |
@@ -72,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0014-longest-common-prefix) |
 | [0205-isomorphic-strings](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0205-isomorphic-strings) |
+| [0242-valid-anagram](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0424-longest-repeating-character-replacement) |
 | [0771-jewels-and-stones](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0796-rotate-string) |

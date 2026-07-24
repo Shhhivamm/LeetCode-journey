@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0143-reorder-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0189-rotate-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1768-merge-strings-alternately) |
 ## Array
 |  |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0485-max-consecutive-ones) |
 | [0525-contiguous-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0525-contiguous-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0628-maximum-product-of-three-numbers) |
+| [0977-squares-of-a-sorted-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1004-max-consecutive-ones-iii) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1394-find-lucky-integer-in-an-array) |
 ## Sorting
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0242-valid-anagram) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0628-maximum-product-of-three-numbers) |
+| [0977-squares-of-a-sorted-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0977-squares-of-a-sorted-array) |
 ## String
 |  |
 | ------- |

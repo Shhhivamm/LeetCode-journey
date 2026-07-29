@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1004-max-consecutive-ones-iii) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1394-find-lucky-integer-in-an-array) |
+| [2678-number-of-senior-citizens](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2678-number-of-senior-citizens) |
 ## Sorting
 |  |
 | ------- |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2000-reverse-prefix-of-word](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2000-reverse-prefix-of-word) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2390-removing-stars-from-a-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2390-removing-stars-from-a-string) |
+| [2678-number-of-senior-citizens](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2678-number-of-senior-citizens) |
 ## String Matching
 |  |
 | ------- |

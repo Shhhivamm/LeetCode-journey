@@ -1,24 +1,18 @@
 class Solution:
     def longestPalindrome(self, s: str) -> int:
+        
+        # HASHSET APPROACH
 
-        # HASHMAP APPROACH
-        mapp = {}
-        for ch in s:
-            if ch in mapp:
-                mapp[ch] += 1
-            else:
-                mapp[ch] = 1
+        seen = set()
         length = 0
-        odd_val = False
 
-        for count in mapp.values():
-
-            if count % 2 ==0:
-                length += count
+        for ch in s:
+            if ch in seen:
+                seen.remove(ch)
+                length += 2
             else:
-                length += count - 1
-                odd_val = True
-            
-        if odd_val:
-            length +=  1
-        return length
+                seen.add(ch)
+        if seen:
+            return length + 1
+        else:
+            return length 

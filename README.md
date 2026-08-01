@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2287-rearrange-characters-to-make-target-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2390-removing-stars-from-a-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2390-removing-stars-from-a-string) |
 | [2678-number-of-senior-citizens](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2678-number-of-senior-citizens) |
+| [2696-minimum-string-length-after-removing-substrings](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2696-minimum-string-length-after-removing-substrings) |
 ## String Matching
 |  |
 | ------- |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [2000-reverse-prefix-of-word](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2000-reverse-prefix-of-word) |
 | [2390-removing-stars-from-a-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2390-removing-stars-from-a-string) |
+| [2696-minimum-string-length-after-removing-substrings](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2696-minimum-string-length-after-removing-substrings) |
 ## Matrix
 |  |
 | ------- |
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0054-spiral-matrix) |
 | [2390-removing-stars-from-a-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2390-removing-stars-from-a-string) |
+| [2696-minimum-string-length-after-removing-substrings](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2696-minimum-string-length-after-removing-substrings) |
 ## Greedy
 |  |
 | ------- |

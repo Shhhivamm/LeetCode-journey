@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1394-find-lucky-integer-in-an-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2287-rearrange-characters-to-make-target-string) |
+| [3731-find-missing-elements](https://github.com/Shhhivamm/LeetCode-journey/tree/master/3731-find-missing-elements) |
 ## Two Pointers
 |  |
 | ------- |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1394-find-lucky-integer-in-an-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2678-number-of-senior-citizens](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2678-number-of-senior-citizens) |
+| [3731-find-missing-elements](https://github.com/Shhhivamm/LeetCode-journey/tree/master/3731-find-missing-elements) |
 ## Sorting
 |  |
 | ------- |
@@ -86,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1636-sort-array-by-increasing-frequency) |
+| [3731-find-missing-elements](https://github.com/Shhhivamm/LeetCode-journey/tree/master/3731-find-missing-elements) |
 ## String
 |  |
 | ------- |

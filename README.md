@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1636-sort-array-by-increasing-frequency) |
+| [1929-concatenation-of-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1929-concatenation-of-array) |
 | [2678-number-of-senior-citizens](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2678-number-of-senior-citizens) |
 | [3731-find-missing-elements](https://github.com/Shhhivamm/LeetCode-journey/tree/master/3731-find-missing-elements) |
 ## Sorting
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0054-spiral-matrix) |
+| [1929-concatenation-of-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1929-concatenation-of-array) |
 | [2390-removing-stars-from-a-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2390-removing-stars-from-a-string) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2696-minimum-string-length-after-removing-substrings) |
 ## Greedy

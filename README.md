@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0075-sort-colors) |
 | [0143-reorder-list](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0143-reorder-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0189-rotate-array) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0054-spiral-matrix) |
+| [0075-sort-colors](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0075-sort-colors) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0189-rotate-array) |
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0242-valid-anagram) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0628-maximum-product-of-three-numbers) |
@@ -206,4 +209,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0595-big-countries](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0595-big-countries) |
 | [1148-article-views-i](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1148-article-views-i) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1757-recyclable-and-low-fat-products) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->

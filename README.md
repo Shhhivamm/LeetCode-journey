@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0242-valid-anagram) |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0143-reorder-list) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1081-smallest-subsequence-of-distinct-characters) |
@@ -218,4 +220,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0075-sort-colors) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->

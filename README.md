@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0075-sort-colors) |
 | [0143-reorder-list](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0143-reorder-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0160-intersection-of-two-linked-lists) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0014-longest-common-prefix) |
 | [0041-first-missing-positive](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0041-first-missing-positive) |
+| [0042-trapping-rain-water](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0075-sort-colors) |
@@ -172,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0143-reorder-list) |
 | [0503-next-greater-element-ii](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0678-valid-parenthesis-string) |
@@ -204,12 +207,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0042-trapping-rain-water) |
 | [0503-next-greater-element-ii](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0739-daily-temperatures) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0042-trapping-rain-water) |
 | [0509-fibonacci-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0678-valid-parenthesis-string) |
 ## Memoization

@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0242-valid-anagram) |
 | [0409-longest-palindrome](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0424-longest-repeating-character-replacement) |
+| [0678-valid-parenthesis-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0678-valid-parenthesis-string) |
 | [0771-jewels-and-stones](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0796-rotate-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0143-reorder-list) |
 | [0503-next-greater-element-ii](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0503-next-greater-element-ii) |
+| [0678-valid-parenthesis-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0678-valid-parenthesis-string) |
 | [0735-asteroid-collision](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0739-daily-temperatures) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -197,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0409-longest-palindrome) |
+| [0678-valid-parenthesis-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0678-valid-parenthesis-string) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 ## Monotonic Stack
 |  |
@@ -208,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0509-fibonacci-number) |
+| [0678-valid-parenthesis-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0678-valid-parenthesis-string) |
 ## Memoization
 |  |
 | ------- |
@@ -235,4 +239,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0020-valid-parentheses) |
+| [0678-valid-parenthesis-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0678-valid-parenthesis-string) |
 <!---LeetCode Topics End-->

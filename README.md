@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1636-sort-array-by-increasing-frequency](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1929-concatenation-of-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1929-concatenation-of-array) |
+| [2164-sort-even-and-odd-indices-independently](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2678-number-of-senior-citizens](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2678-number-of-senior-citizens) |
 | [3731-find-missing-elements](https://github.com/Shhhivamm/LeetCode-journey/tree/master/3731-find-missing-elements) |
 ## Sorting
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1636-sort-array-by-increasing-frequency) |
+| [2164-sort-even-and-odd-indices-independently](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [3731-find-missing-elements](https://github.com/Shhhivamm/LeetCode-journey/tree/master/3731-find-missing-elements) |
 ## String
 |  |

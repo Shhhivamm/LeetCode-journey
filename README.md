@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0242-valid-anagram) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0143-reorder-list) |
 | [0503-next-greater-element-ii](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0503-next-greater-element-ii) |
@@ -218,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0042-trapping-rain-water) |
 | [0509-fibonacci-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0678-valid-parenthesis-string) |
@@ -248,5 +251,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0032-longest-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0678-valid-parenthesis-string) |
 <!---LeetCode Topics End-->

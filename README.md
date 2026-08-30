@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0143-reorder-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0189-rotate-array) |
+| [0844-backspace-string-compare](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0844-backspace-string-compare) |
 | [0977-squares-of-a-sorted-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1768-merge-strings-alternately) |
 | [2000-reverse-prefix-of-word](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2000-reverse-prefix-of-word) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0678-valid-parenthesis-string) |
 | [0771-jewels-and-stones](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0796-rotate-string) |
+| [0844-backspace-string-compare](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -189,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0678-valid-parenthesis-string) |
 | [0735-asteroid-collision](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0739-daily-temperatures) |
+| [0844-backspace-string-compare](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1544-make-the-string-great](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1544-make-the-string-great) |
@@ -204,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0054-spiral-matrix) |
 | [0735-asteroid-collision](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0735-asteroid-collision) |
+| [0844-backspace-string-compare](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0844-backspace-string-compare) |
 | [1929-concatenation-of-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1929-concatenation-of-array) |
 | [2390-removing-stars-from-a-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2390-removing-stars-from-a-string) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2696-minimum-string-length-after-removing-substrings) |

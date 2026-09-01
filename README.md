@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0041-first-missing-positive](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0049-group-anagrams) |
+| [0073-set-matrix-zeroes](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0073-set-matrix-zeroes) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0205-isomorphic-strings) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0075-sort-colors) |
 | [0118-pascals-triangle](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0118-pascals-triangle) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -211,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0073-set-matrix-zeroes) |
 ## Simulation
 |  |
 | ------- |

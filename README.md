@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0075-sort-colors) |
+| [0118-pascals-triangle](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0118-pascals-triangle) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0189-rotate-array) |
@@ -237,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0042-trapping-rain-water) |
+| [0118-pascals-triangle](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0118-pascals-triangle) |
 | [0509-fibonacci-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0678-valid-parenthesis-string) |
 ## Memoization

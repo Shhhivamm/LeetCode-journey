@@ -1,6 +1,5 @@
-class Solution:
-    def lengthOfLongestSubstring(self, s: str) -> int:
-        # Slinding window + Set
+class Solution(object):
+    def lengthOfLongestSubstring(self, s):
         charSet = set()
         l = 0
         res = 0

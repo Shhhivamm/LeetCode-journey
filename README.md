@@ -193,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Number Theory
 |  |
 | ------- |

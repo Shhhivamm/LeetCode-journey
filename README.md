@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0143-reorder-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0189-rotate-array) |
+| [0287-find-the-duplicate-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0287-find-the-duplicate-number) |
 | [0844-backspace-string-compare](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0844-backspace-string-compare) |
 | [0977-squares-of-a-sorted-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1768-merge-strings-alternately) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0189-rotate-array) |
+| [0287-find-the-duplicate-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0287-find-the-duplicate-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0485-max-consecutive-ones) |
 | [0503-next-greater-element-ii](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0503-next-greater-element-ii) |
@@ -181,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0287-find-the-duplicate-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0287-find-the-duplicate-number) |
 | [1004-max-consecutive-ones-iii](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1004-max-consecutive-ones-iii) |
 ## Prefix Sum
 |  |
@@ -195,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0287-find-the-duplicate-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0287-find-the-duplicate-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Number Theory
@@ -285,4 +289,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0032-longest-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0678-valid-parenthesis-string) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->

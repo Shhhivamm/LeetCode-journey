@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0002-add-two-numbers) |
 | [0048-rotate-image](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0189-rotate-array) |
 | [0263-ugly-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0263-ugly-number) |
 | [0509-fibonacci-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0509-fibonacci-number) |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0002-add-two-numbers) |
+| [0050-powx-n](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0050-powx-n) |
 | [0143-reorder-list](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0143-reorder-list) |
 | [0509-fibonacci-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0509-fibonacci-number) |
 ## Hash Table

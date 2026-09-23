@@ -5,11 +5,11 @@ class Solution:
         count = [0] * 26
 
         for ch in s:
-            idx = ord(ch) - 97
+            idx = ord(ch) - ord("a")
             count[idx] += 1
         
         for ch in t:
-            idx = ord(ch) - 97
+            idx = ord(ch) - ord("a")
             count[idx] -= 1
         
         for num in count:

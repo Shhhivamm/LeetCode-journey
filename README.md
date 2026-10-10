@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0205-isomorphic-strings) |
+| [0229-majority-element-ii](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0242-valid-anagram) |
 | [0409-longest-palindrome](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0424-longest-repeating-character-replacement) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0189-rotate-array) |
+| [0229-majority-element-ii](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0229-majority-element-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0287-find-the-duplicate-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0485-max-consecutive-ones) |
@@ -123,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0242-valid-anagram) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0628-maximum-product-of-three-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0977-squares-of-a-sorted-array) |
@@ -177,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0229-majority-element-ii) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1394-find-lucky-integer-in-an-array) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2287-rearrange-characters-to-make-target-string) |
 ## Sliding Window
@@ -315,4 +319,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->

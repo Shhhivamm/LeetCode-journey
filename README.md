@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0189-rotate-array) |
 | [0263-ugly-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0263-ugly-number) |
+| [0342-power-of-four](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0628-maximum-product-of-three-numbers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1248-count-number-of-nice-subarrays) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0050-powx-n) |
 | [0143-reorder-list](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0143-reorder-list) |
+| [0342-power-of-four](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0509-fibonacci-number) |
 ## Hash Table
 |  |
@@ -217,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0287-find-the-duplicate-number) |
+| [0342-power-of-four](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0342-power-of-four) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Number Theory

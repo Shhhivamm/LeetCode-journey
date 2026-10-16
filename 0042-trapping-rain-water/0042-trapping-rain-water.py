@@ -1,18 +1,24 @@
 class Solution:
-    def trap(self, height: List[int]) -> int:
-        stack = []
-        water = 0
+    def trap(self, height: list[int]) -> int:
+        
+        left=0
+        right=len(height)-1
 
-        for i in range(len(height)):
-            while stack and height[i] > height[stack[-1]]:
-                bottom = stack.pop()
-                if not stack:
-                    break
-                left = stack[-1]
-                width = i - left - 1
+        leftmax=0
+        rightmax=0
+        totalwater =0
 
-                bounded_height = min(height[left], height[i]) - height[bottom]
+        while left<right:
+            leftmax=max(leftmax,height[left])
+            rightmax=max(rightmax,height[right])
 
-                water += width * bounded_height
-            stack.append(i)
-        return water
+            if leftmax<=rightmax:
+
+                totalwater+=leftmax-height[left]
+                left+=1
+
+            else:
+                totalwater+=rightmax-height[right] 
+                right-=1
+
+        return totalwater

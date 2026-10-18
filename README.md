@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0525-contiguous-array) |
 | [0771-jewels-and-stones](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0771-jewels-and-stones) |
 | [0904-fruit-into-baskets](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0904-fruit-into-baskets) |
+| [1074-number-of-submatrices-that-sum-to-target](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 | [1207-unique-number-of-occurrences](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1207-unique-number-of-occurrences) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1004-max-consecutive-ones-iii) |
+| [1074-number-of-submatrices-that-sum-to-target](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 | [1207-unique-number-of-occurrences](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1207-unique-number-of-occurrences) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1248-count-number-of-nice-subarrays) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -210,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0525-contiguous-array](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0525-contiguous-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1004-max-consecutive-ones-iii) |
+| [1074-number-of-submatrices-that-sum-to-target](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1248-count-number-of-nice-subarrays) |
 ## Enumeration
 |  |
@@ -251,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Shhhivamm/LeetCode-journey/tree/master/0074-search-a-2d-matrix) |
+| [1074-number-of-submatrices-that-sum-to-target](https://github.com/Shhhivamm/LeetCode-journey/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 ## Simulation
 |  |
 | ------- |
